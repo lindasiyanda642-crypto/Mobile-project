@@ -1,0 +1,64 @@
+//* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #fff; /* Changed to white to match the full page look */
+}
+
+/* Navigation Bar */
+nav {
+    background: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+    width: 100%; /* Ensures nav is full width */
+    box-sizing: border-box;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff9900; 
+}
+
+/* Content Area - CHANGED FOR FULL PAGE */
+main {
+    padding: 40px;      /* Increased padding for a cleaner look on big screens */
+    width: 100%;        /* Makes the content area span the whole width */
+    box-sizing: border-box; /* Crucial: ensures padding doesn't cause horizontal scrolling */
+    background: white;
+    min-height: 100vh;  /* Makes sure the white background covers the full height of the screen */
+}
+
+/* Table Styling for Requirement 1.5 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #333;
+    color: white;
+}
+
+/* Responsive Image styling - Helping with your full-page layout */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px 0; /* Align to the left/start instead of auto-centering */
+}
